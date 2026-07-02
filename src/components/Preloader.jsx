@@ -29,7 +29,7 @@ const Preloader = () => {
           <motion.div 
             exit={{ opacity: 0, scale: 0.95, y: -20 }}
             transition={{ duration: 0.4, ease: "easeOut" }}
-            className="relative text-5xl md:text-7xl font-black tracking-tighter"
+            className="relative text-3xl md:text-5xl font-black tracking-tighter text-center px-4"
           >
             {/* Background text (empty state) */}
             <div className="text-red-900/30">

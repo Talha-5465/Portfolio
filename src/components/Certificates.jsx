@@ -2,23 +2,32 @@ import React from 'react';
 import { certificates } from '../data/portfolioData';
 
 const CertificateCard = ({ cert, aosDelay }) => (
-  <div 
+  <a 
+    href={cert.pdfUrl}
+    target="_blank"
+    rel="noopener noreferrer"
     data-aos="zoom-in"
     data-aos-delay={aosDelay}
-    className="bg-black/20 backdrop-blur-sm rounded-2xl p-5 border border-white/10 hover:border-white/25 hover:scale-105 hover:shadow-[0_15px_40px_rgba(0,0,0,0.3)] transition-all duration-500 cursor-default group"
+    className="bg-black/20 backdrop-blur-sm rounded-2xl p-5 border border-white/10 hover:border-white/25 hover:scale-105 hover:shadow-[0_15px_40px_rgba(0,0,0,0.3)] transition-all duration-500 cursor-pointer group block"
   >
     <div className="flex items-start gap-4">
       <span className="text-2xl mt-0.5 group-hover:scale-110 transition-transform duration-300">{cert.icon}</span>
-      <div>
+      <div className="flex-1">
         <h3 className="text-white font-bold text-sm md:text-base leading-tight mb-1 group-hover:text-white transition-colors">
           {cert.name}
         </h3>
-        <p className="text-white/50 text-xs font-semibold uppercase tracking-wider">
+        <p className="text-white/50 text-xs font-semibold uppercase tracking-wider mb-2">
           {cert.issuer}
         </p>
+        <span className="text-[10px] text-red-200 font-bold uppercase tracking-wider group-hover:text-red-100 transition-colors flex items-center gap-1">
+          Verify Certificate
+          <svg className="w-3 h-3 transform group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </span>
       </div>
     </div>
-  </div>
+  </a>
 );
 
 const Certificates = () => {

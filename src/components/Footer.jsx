@@ -25,9 +25,12 @@ const Footer = () => {
       </div>
 
       {/* Middle Huge Text */}
-      <div className="w-full flex justify-center items-center py-20 md:py-24 overflow-hidden">
-        <h2 className="text-[18vw] md:text-[16vw] leading-none font-sans font-bold tracking-tighter lowercase select-none text-[#f4f4f4] w-full text-center">
-          {personalInfo.brandName.toLowerCase()}
+      <div className="w-full flex flex-col justify-center items-center py-20 md:py-24 overflow-hidden gap-0">
+        <h2 className="text-[10vw] md:text-[9vw] leading-[0.9] font-sans font-bold tracking-tighter lowercase select-none text-[#f4f4f4] w-full text-center">
+          hafiz talha
+        </h2>
+        <h2 className="text-[13vw] md:text-[11vw] leading-[0.9] font-sans font-bold tracking-tighter lowercase select-none text-[#f4f4f4] w-full text-center">
+          amir
         </h2>
       </div>
 
